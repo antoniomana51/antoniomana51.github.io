@@ -6,20 +6,20 @@
 
 export const site = {
   // Shown in the header, footer, and browser tab
-  name: "Your Name",
+  name: "Antonio Herrera",
 
   // The big line on the home page. One sentence about what you make.
-  tagline: "An artist making things worth looking at.",
+  tagline: "Antonio Herrera",
 
   // A short paragraph under the tagline
   intro:
-    "Replace this with two or three sentences about your practice: what you make, what you care about, and what you're working on now.",
+    "Integrative media producer from California interested mainly in sports media, new media, and documentary making.",
 
   // Used by search engines and when your link is shared (keep it under ~160 characters)
-  description: "Portfolio of Your Name — selected work in ...",
+  description: "Antonio Herrera",
 
   // Shown in the footer. Delete the line if you'd rather not show an email.
-  email: "you@example.com",
+  email: "antoniomana04@gmail.com",
 
   // Top navigation. Add a page to src/pages/, then add a line here to link to it.
   nav: [
@@ -29,7 +29,6 @@ export const site = {
 
   // Footer links. Add, remove, or rename freely.
   social: [
-    { label: "Instagram", url: "https://instagram.com/" },
-    { label: "Vimeo", url: "https://vimeo.com/" },
+    { label: "Instagram", url: "https://instagram.com/antonioo.herrera" },
   ],
 };
