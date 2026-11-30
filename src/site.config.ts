@@ -16,7 +16,7 @@ export const site = {
     "Integrative media producer from California interested mainly in sports media, new media, and documentary making.",
 
   // Used by search engines and when your link is shared (keep it under ~160 characters)
-  description: "Antonio Herrera",
+  description: "Antonio Herrera Portfolio",
 
   // Shown in the footer. Delete the line if you'd rather not show an email.
   email: "antoniomana04@gmail.com",
