@@ -7,7 +7,7 @@
 title: Shine on Norlin Projection
 description: A projection mapping project designed for Norlin Library in celebration of the University of Colorado Boulder’s 150th anniversary.
 category: Projection Mapping
-date: 10/1/2026 - 11/1/2026 
+date: October 2026 
 role: Artist
 
 cover: ../../assets/work/field-notes-cover.jpg
