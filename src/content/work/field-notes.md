@@ -4,11 +4,11 @@
 # or YouTube (https://www.youtube.com/embed/CODE), not the normal watch link.
 # The video replaces the cover at the top of the page; the cover is still
 # used for the card on the home page.
-title: Field Notes
-description: A short film about walking the same route every morning for a year.
-category: Short film
-date: 2024-11-02
-role: Director, editor
+title: Shine on Norlin Projection
+description: A projection mapping project designed for Norlin Library in celebration of the University of Colorado Boulder’s 150th anniversary.
+category: Projection Mapping
+date: 10/1/2026 - 11/1/2026 
+role: Artist
 
 cover: ../../assets/work/field-notes-cover.jpg
 coverAlt: Rolling green and tan hills layered in front of a pale sun.
