@@ -6,11 +6,11 @@
 #  The filename (night-market.md) becomes the web address: /work/night-market
 #  Lines starting with # are notes. They don't show up on the site.
 # ─────────────────────────────────────────────────────────────
-title: Night Market
-description: A series of three posters for a neighborhood night market.   # one sentence, shown on the card
-category: Print design      # a short label, e.g. Photography, Short film, Installation
-date: 2025-09-12            # year-month-day. Newest projects are listed first.
-role: Designer, illustrator # optional
+title: Night Lights Denver
+description: Projection Mapping on the Daniels & Fisher Tower in Denver CO
+category: Projection Mapping      # a short label, e.g. Photography, Short film, Installation
+date: 2026-11-27            # year-month-day. Newest projects are listed first.
+role: Artist
 
 cover: ../../assets/work/night-market-cover.jpg   # the picture on the card and at the top of the page
 coverAlt: Overlapping red and orange circles on a deep blue background, with a small pale moon at upper right.
